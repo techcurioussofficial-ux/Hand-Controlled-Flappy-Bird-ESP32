@@ -35,7 +35,7 @@ This project combines an **ESP32**, an **HC-SR04 Ultrasonic Sensor**, and **Pyth
 
 The following diagram shows the complete connection between the ESP32 DevKit V1 and HC-SR04 ultrasonic sensor.
 
-![ESP32 HC-SR04 Wiring Diagram](Images/Wiring-Diagram.png)
+![ESP32 HC-SR04 Wiring Diagram](Wiring-Diagram.png)
 
 ### Pin Connections
 
