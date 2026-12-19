@@ -67,8 +67,8 @@ The HC-SR04 ECHO pin outputs approximately 5V, while ESP32 GPIO pins are 3.3V lo
 
 <!-- Add your wiring diagram here -->
 
-[ESP32 HC-SR04 Wiring Diagram
-
+![ESP32 HC-SR04 Wiring Diagram]([ESP32 HC-SR04 Wiring Diagram
+)
 ## 💻 Software Requirements
 
 - Arduino IDE
