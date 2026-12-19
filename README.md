@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="Project-Thumbnail.png" alt="TechCurious Hand Controlled Flappy Bird" width="100%">
+</p>
 # 🐦 Hand-Controlled Flappy Bird Using ESP32 & HC-SR04
 
 Control the Flappy Bird game using your hand movements — no keyboard or mouse required!
@@ -7,10 +10,6 @@ This project combines an **ESP32**, an **HC-SR04 Ultrasonic Sensor**, and **Pyth
 ## 🎮 Project Demo
 
 <!-- Add your project demo video or GIF here -->
-
-<p align="center">
-  <img src="Project-Thumbnail.png" width="100%">
-</p>
 
 ## ✨ Features
 
