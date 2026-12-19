@@ -8,7 +8,9 @@ This project combines an **ESP32**, an **HC-SR04 Ultrasonic Sensor**, and **Pyth
 
 <!-- Add your project demo video or GIF here -->
 
-![Hand Controlled Flappy Bird](Images/Project-Demo.gif)
+<p align="center">
+  <img src="Project-Thumbnail.png" width="100%">
+</p>
 
 ## ✨ Features
 
