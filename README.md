@@ -31,16 +31,26 @@ This project combines an **ESP32**, an **HC-SR04 Ultrasonic Sensor**, and **Pyth
 | USB Cable | 1 |
 | Computer / Laptop | 1 |
 
-## 🔌 Circuit Connections
+## 🔌 Circuit Wiring Diagram
 
-### HC-SR04 to ESP32
+The following diagram shows the complete connection between the ESP32 DevKit V1 and HC-SR04 ultrasonic sensor.
 
-| HC-SR04 Pin | ESP32 Pin |
+![ESP32 HC-SR04 Wiring Diagram](Images/Wiring-Diagram.png)
+
+### Pin Connections
+
+| HC-SR04 | ESP32 |
 |---|---|
-| VCC | VIN / 5V |
+| VCC | VIN (5V) |
 | GND | GND |
 | TRIG | GPIO 19 |
-| ECHO | GPIO 18 (through voltage divider) |
+| ECHO | GPIO 18 (Voltage Divider) |
+
+**Voltage Divider:**
+- ECHO → 1kΩ resistor → GPIO 18
+- GPIO 18 → 2kΩ resistor → GND
+
+⚠️ Never connect the HC-SR04 ECHO directly to ESP32 GPIO.
 
 ### ⚠️ Important: ECHO Voltage Divider
 
