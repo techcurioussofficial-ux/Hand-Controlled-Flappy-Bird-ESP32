@@ -8,9 +8,11 @@ Control the Flappy Bird game using your hand movements — no keyboard or mouse 
 
 This project combines an **ESP32**, an **HC-SR04 Ultrasonic Sensor**, and **Python (Pygame)** to create a touchless gaming experience. The ultrasonic sensor measures the distance of your hand, and the ESP32 sends the distance data to a computer through USB serial communication. Python reads this data and controls the bird in the game.
 
-## 🎮 Project Demo
+### 🎬 Project Video Demo
 
-<!-- Add your project demo video or GIF here -->
+**[▶️ Watch the Project Video on Instagram](https://www.instagram.com/reel/DgiUgBBOtpy/?utm_source=ig_web_copy_link&lqvp=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==)**
+
+---
 
 ## ✨ Features
 
